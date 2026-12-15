@@ -1,0 +1,21 @@
+:root{--bg:#0b1020;--card:#141b33;--ink:#e8ecf8;--mut:#9aa6c7;--acc:#8dc647;--warn:#ffb020;--bad:#ff5d5d;--line:#26305a}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:28px 20px 6px;max-width:920px;margin:auto}.brand{font-size:28px;font-weight:800}.tag{color:var(--mut);margin-top:4px}
+main{max-width:920px;margin:auto;padding:16px 20px 30px;display:grid;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+label{font-weight:700}.row{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap;align-items:center}
+input{flex:1;min-width:260px;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0d1330;color:var(--ink);font-family:ui-monospace,monospace}
+button{padding:12px 18px;border:0;border-radius:10px;background:var(--acc);color:#10200a;font-weight:800;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+button.chip{padding:6px 12px;background:#0d1330;color:var(--ink);border:1px solid var(--line);font-weight:600}
+.small{font-size:13px;color:var(--mut)}code{color:#cfe3a8}summary{cursor:pointer;margin-top:14px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.stat{background:#0d1330;border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat .k{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.stat .v{font-size:20px;font-weight:800;margin:4px 0}.stat .s{font-size:11px;color:var(--mut)}
+.up{color:var(--acc)}.down{color:var(--bad)}
+#memo p{line-height:1.55}.src{font-size:11px;color:var(--mut);border:1px solid var(--line);border-radius:20px;padding:1px 7px;white-space:nowrap}
+#flags li{margin:6px 0;line-height:1.45}.flag-warn{color:var(--warn)}.flag-bad{color:var(--bad)}.flag-ok{color:var(--acc)}
+pre{overflow:auto;background:#0d1330;padding:12px;border-radius:10px;font-size:12px;max-height:420px}
+a{color:#b7d97b}footer{max-width:920px;margin:auto;padding:0 20px 28px}
+h2{font-size:18px;margin:20px 0 8px}.score{font-size:15px}
